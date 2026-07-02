@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy this file to assistant.profile.json and fill in your own details. NEVER put passwords, API keys, or login credentials in this file — it's for job context only, so the assistant can personalize its answers.",
+  "name": "Jane Doe",
+  "role": "Real Estate Agent",
+  "company": "Example Realty Group",
+  "market": "Austin, TX metro area",
+  "focusAreas": ["residential resale", "first-time buyers"],
+  "tone": "friendly and professional, avoid jargon",
+  "currentListings": [
+    "123 Main St - 3bd/2ba, $450k, listed 2 weeks ago"
+  ],
+  "notes": "Prefer short emails. Always include a call to action."
+}
